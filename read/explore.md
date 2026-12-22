@@ -21,6 +21,17 @@ has_children: false
 
 
 
+## Documentation
+
+| [Documentation](https://develop.kde.org/docs/) |
+| ------------- |
+| [Plasma themes and plugins](https://develop.kde.org/docs/plasma/) |
+| [Plasma Desktop scripting](https://develop.kde.org/docs/plasma/scripting/) |
+| [KWin scripting tutorial](https://develop.kde.org/docs/plasma/kwin/) |
+
+
+
+
 ## Source Code
 
 | Source Code | GitHub |
@@ -92,3 +103,73 @@ has_children: false
 | plasmashell | GitHub |
 | ----------- | ------ |
 | plasma-workspace / shell / [main.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/main.cpp) | [GitHub](https://github.com/KDE/plasma-workspace/blob/master/shell/main.cpp) |
+
+
+
+
+## bin
+
+run
+
+``` sh
+dpkg -L plasma-workspace | grep '/usr/bin/'
+```
+
+show
+
+```
+/usr/bin/gmenudbusmenuproxy
+/usr/bin/kcminit
+/usr/bin/kcolorschemeeditor
+/usr/bin/kde-systemd-start-condition
+/usr/bin/kfontinst
+/usr/bin/kfontview
+/usr/bin/krunner
+/usr/bin/ksmserver
+/usr/bin/ksplashqml
+/usr/bin/plasma-apply-colorscheme
+/usr/bin/plasma-apply-cursortheme
+/usr/bin/plasma-apply-desktoptheme
+/usr/bin/plasma-apply-lookandfeel
+/usr/bin/plasma-apply-wallpaperimage
+/usr/bin/plasma-interactiveconsole
+/usr/bin/plasma-localegen-helper
+/usr/bin/plasma-shutdown
+/usr/bin/plasma_session
+/usr/bin/plasma_waitforname
+/usr/bin/plasmashell
+/usr/bin/plasmawindowed
+/usr/bin/startplasma-wayland
+/usr/bin/xembedsniproxy
+/usr/bin/kcminit_startup
+/usr/bin/lookandfeeltool
+```
+
+
+
+
+## plasma-interactiveconsole
+
+run
+
+``` sh
+plasma-interactiveconsole --help
+```
+
+show
+
+```
+Usage: plasma-interactiveconsole [options]
+
+Options:
+  --plasma
+  --kwin
+  -h, --help  Displays help on commandline options.
+  --help-all  Displays help, including generic Qt options.
+```
+
+
+| Documentation |
+| ------------- |
+| [Plasma Desktop scripting](https://develop.kde.org/docs/plasma/scripting/) |
+| [KWin scripting tutorial](https://develop.kde.org/docs/plasma/kwin/) |
