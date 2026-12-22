@@ -24,6 +24,21 @@ has_children: false
 
 
 
+## Plasma
+
+| Plasma Core | GitHub |
+| ----------- | ------ |
+| [plasma-workspace](https://invent.kde.org/plasma/plasma-workspace) | [GitHub](https://github.com/KDE/plasma-workspace) |
+
+
+| Plasma Implement | GitHub |
+| ---------------- | ------ |
+| [plasma-desktop](https://invent.kde.org/plasma/plasma-desktop) | [GitHub](https://github.com/KDE/plasma-desktop) |
+| [plasma-mobile](https://invent.kde.org/plasma/plasma-mobile) | [GitHub](https://github.com/KDE/plasma-mobile) |
+| [plasma-bigscreen](https://invent.kde.org/plasma/plasma-bigscreen) | [GitHub](https://github.com/KDE/plasma-bigscreen) |
+
+
+
 
 ## kwin_wayland
 
