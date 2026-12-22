@@ -10,6 +10,17 @@ has_children: true
 
 
 
+## Plasma
+
+| Plasma |
+| ------ |
+| [Plasma Desktop](https://kde.org/plasma-desktop/) |
+| [Plasma Mobile](https://plasma-mobile.org/) |
+| [Plasma Plasma Bigscreen](https://plasma-bigscreen.org/) |
+
+
+
+
 ## Source Code
 
 | Source Code | GitHub |

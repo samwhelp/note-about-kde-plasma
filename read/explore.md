@@ -10,6 +10,17 @@ has_children: false
 
 
 
+## Plasma
+
+| Plasma |
+| ------ |
+| [Plasma Desktop](https://kde.org/plasma-desktop/) |
+| [Plasma Mobile](https://plasma-mobile.org/) |
+| [Plasma Plasma Bigscreen](https://plasma-bigscreen.org/) |
+
+
+
+
 ## Source Code
 
 | Source Code | GitHub |
@@ -24,7 +35,8 @@ has_children: false
 
 
 
-## Plasma
+
+## Source Code / Plasma
 
 | Plasma Core | GitHub |
 | ----------- | ------ |
