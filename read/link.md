@@ -36,6 +36,17 @@ has_children: true
 
 
 
+## Documentation
+
+| [Documentation](https://develop.kde.org/docs/) |
+| ------------- |
+| [Plasma themes and plugins](https://develop.kde.org/docs/plasma/) |
+| [Plasma Desktop scripting](https://develop.kde.org/docs/plasma/scripting/) |
+| [KWin scripting tutorial](https://develop.kde.org/docs/plasma/kwin/) |
+
+
+
+
 ## Just the Docs
 
 | Link | GitHub |
