@@ -21,6 +21,17 @@ has_children: true
 
 
 
+## Documentation
+
+| [Documentation](https://develop.kde.org/docs/) |
+| ------------- |
+| [Plasma themes and plugins](https://develop.kde.org/docs/plasma/) |
+| [Plasma Desktop scripting](https://develop.kde.org/docs/plasma/scripting/) |
+| [KWin scripting tutorial](https://develop.kde.org/docs/plasma/kwin/) |
+
+
+
+
 ## Source Code
 
 | Source Code | GitHub |
@@ -32,17 +43,6 @@ has_children: true
 | [kded](https://invent.kde.org/frameworks/kded) | [GitHub](https://github.com/KDE/kded) |
 | [kglobalacceld](https://invent.kde.org/plasma/kglobalacceld) | [GitHub](https://github.com/KDE/kglobalacceld) |
 | [plasma-integration](https://invent.kde.org/plasma/plasma-integration) | [GitHub](https://github.com/KDE/plasma-integration) |
-
-
-
-
-## Documentation
-
-| [Documentation](https://develop.kde.org/docs/) |
-| ------------- |
-| [Plasma themes and plugins](https://develop.kde.org/docs/plasma/) |
-| [Plasma Desktop scripting](https://develop.kde.org/docs/plasma/scripting/) |
-| [KWin scripting tutorial](https://develop.kde.org/docs/plasma/kwin/) |
 
 
 
