@@ -38,6 +38,23 @@ has_children: false
 | [plasma-bigscreen](https://invent.kde.org/plasma/plasma-bigscreen) | [GitHub](https://github.com/KDE/plasma-bigscreen) |
 
 
+| Plasma Desktop Shell |
+| -------------------- |
+| [/usr/share/plasma/shells/org.kde.plasma.desktop/](https://invent.kde.org/plasma/plasma-desktop/-/tree/master/desktoppackage) |
+| [/usr/share/plasma/shells/org.kde.plasma.desktop/metadata.json](https://invent.kde.org/plasma/plasma-desktop/-/blob/master/desktoppackage/metadata.json) |
+| [/usr/share/plasma/shells/org.kde.plasma.desktop/contents/](https://invent.kde.org/plasma/plasma-desktop/-/tree/master/desktoppackage/contents) |
+
+
+| Plasma Mobile Shell |
+| ------------------- |
+| [Plasma Mobile Shell](https://invent.kde.org/plasma/plasma-mobile/-/tree/master/shell) |
+
+
+| Plasma Bigscreen Shell |
+| ---------------------- |
+| [Plasma Mobile Shell](https://invent.kde.org/plasma/plasma-bigscreen/-/tree/master/shell) |
+
+
 
 
 ## kwin_wayland
