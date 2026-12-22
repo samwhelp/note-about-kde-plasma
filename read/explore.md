@@ -171,5 +171,5 @@ Options:
 
 | Documentation |
 | ------------- |
-| [Plasma Desktop scripting](https://develop.kde.org/docs/plasma/scripting/) |
-| [KWin scripting tutorial](https://develop.kde.org/docs/plasma/kwin/) |
+| [Plasma Desktop scripting](https://develop.kde.org/docs/plasma/scripting/#running-scripts) |
+| [KWin scripting tutorial](https://develop.kde.org/docs/plasma/kwin/#quick-start-desktop-console) |
