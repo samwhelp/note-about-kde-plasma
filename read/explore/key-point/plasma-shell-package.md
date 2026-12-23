@@ -267,3 +267,69 @@ void ShellCorona::setShell(const QString &shell)
 [Shell]
 ShellPackage=org.kde.plasma.desktop
 ```
+
+
+
+
+## try
+
+* there is no dir `/usr/share/plasma/shells/org.kde.plasma.desktop-test`
+
+
+### try-001
+
+``` sh
+PLASMA_DEFAULT_SHELL=org.kde.plasma.desktop-test plasmashell
+```
+
+or run
+
+``` sh
+export PLASMA_DEFAULT_SHELL=org.kde.plasma.desktop-test
+
+plasmashell
+```
+
+show
+
+```
+starting invalid corona "org.kde.plasma.desktop-test"
+```
+
+
+### try-002
+
+run
+
+``` sh
+plasmashell -p org.kde.plasma.desktop-test
+```
+
+or run
+
+``` sh
+plasmashell --shell-plugin org.kde.plasma.desktop-test
+```
+
+show
+
+```
+starting invalid corona "org.kde.plasma.desktop-test"
+```
+
+
+### try-003
+
+
+edit `~/.config/plasmashellrc`
+
+``` ini
+[Shell]
+ShellPackage=org.kde.plasma.desktop-test
+```
+
+then run
+
+``` sh
+plasmashell
+```
