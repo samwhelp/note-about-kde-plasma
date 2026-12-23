@@ -70,12 +70,16 @@ has_children: true
 
 | Plasma Mobile Shell |
 | ------------------- |
-| [Plasma Mobile Shell](https://invent.kde.org/plasma/plasma-mobile/-/tree/master/shell) |
+| [/usr/share/plasma/shells/org.kde.plasma.mobileshell/](https://invent.kde.org/plasma/plasma-mobile/-/tree/master/shell) |
+| [/usr/share/plasma/shells/org.kde.plasma.mobileshell/metadata.json](https://invent.kde.org/plasma/plasma-mobile/-/blob/master/shell/metadata.json) |
+| [/usr/share/plasma/shells/org.kde.plasma.mobileshell/contents/](https://invent.kde.org/plasma/plasma-mobile/-/tree/master/shell/contents) |
 
 
 | Plasma Bigscreen Shell |
 | ---------------------- |
-| [Plasma Mobile Shell](https://invent.kde.org/plasma/plasma-bigscreen/-/tree/master/shell) |
+| [/usr/share/plasma/shells/org.kde.plasma.bigscreen/](https://invent.kde.org/plasma/plasma-bigscreen/-/tree/master/shell) |
+| [/usr/share/plasma/shells/org.kde.plasma.bigscreen/metadata.json](https://invent.kde.org/plasma/plasma-bigscreen/-/blob/master/shell/metadata.json) |
+| [/usr/share/plasma/shells/org.kde.plasma.bigscreen/contents](https://invent.kde.org/plasma/plasma-bigscreen/-/tree/master/shell/contents) |
 
 
 
