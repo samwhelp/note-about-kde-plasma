@@ -18,6 +18,7 @@ grand_parent: 探索
 * [Documentation](#documentation)
 * [Source Code](#source-code)
 * [plasmashell](#plasmashell)
+* [Explore](#explore)
 
 
 
@@ -120,4 +121,25 @@ Options:
   --license                    Show license information.
   --desktopfile <file name>    The base file name of the desktop entry for this
                                application.
+```
+
+
+
+
+## Explore
+
+* plasma-mobile / [plasma-mobile.service](https://invent.kde.org/plasma/plasma-mobile/-/blob/master/plasma-mobile.service)
+
+``` sh
+[Service]
+ExecStart=/usr/bin/startplasmamobile
+```
+
+
+* plasma-mobile / bin / [startplasmamobile.in](https://invent.kde.org/plasma/plasma-mobile/-/blob/master/bin/startplasmamobile.in#L31-L33)
+
+``` cpp
+# start the shell
+export PLASMA_DEFAULT_SHELL=org.kde.plasma.mobileshell
+startplasma-wayland
 ```
