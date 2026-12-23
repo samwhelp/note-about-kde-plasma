@@ -181,7 +181,7 @@ export PLASMA_DEFAULT_SHELL=org.kde.plasma.bigscreen
 
 > plasmashell
 
-* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L3003-L3012)
+* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L3003-L3013)
 
 ``` cpp
 
@@ -199,7 +199,7 @@ QString ShellCorona::defaultShell()
 ```
 
 
-* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L326-L352)
+* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L326-L361)
 
 ``` cpp
 
