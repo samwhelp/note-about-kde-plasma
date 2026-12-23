@@ -199,7 +199,7 @@ QString ShellCorona::defaultShell()
 ```
 
 
-* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L326-L360)
+* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L326-L352)
 
 ``` cpp
 
@@ -218,7 +218,7 @@ void ShellCorona::setShell(const QString &shell)
 ```
 
 
-* plasma-workspace / shell / [main.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L326-L360)
+* plasma-workspace / shell / [main.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/main.cpp#L143)
 
 ``` cpp
         QCommandLineParser cliOptions;
@@ -244,7 +244,7 @@ void ShellCorona::setShell(const QString &shell)
 ```
 
 
-* plasma-workspace / shell / [main.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/main.cpp#L175)
+* plasma-workspace / shell / [main.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/main.cpp#L175-L179)
 
 ``` sh
 
@@ -274,6 +274,10 @@ ShellPackage=org.kde.plasma.desktop
 ## try
 
 * there is no dir `/usr/share/plasma/shells/org.kde.plasma.desktop-test`
+
+* [try-001](#try-001)
+* [try-002](#try-002)
+* [try-003](#try-003)
 
 
 ### try-001
@@ -332,4 +336,10 @@ then run
 
 ``` sh
 plasmashell
+```
+
+show
+
+```
+starting invalid corona "org.kde.plasma.desktop-test"
 ```
