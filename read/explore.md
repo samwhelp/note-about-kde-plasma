@@ -103,6 +103,7 @@ has_children: true
 | plasmashell | GitHub |
 | ----------- | ------ |
 | plasma-workspace / shell / [main.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/main.cpp) | [GitHub](https://github.com/KDE/plasma-workspace/blob/master/shell/main.cpp) |
+| plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp) | [GitHub](https://github.com/KDE/plasma-workspace/blob/master/shell/shellcorona.cpp) |
 
 
 
