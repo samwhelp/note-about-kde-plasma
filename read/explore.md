@@ -117,6 +117,8 @@ has_children: true
 add_executable(plasmashell)
 ```
 
+See: [plasma-shell-package](https://samwhelp.github.io/note-about-kde-plasma/read/explore/key-point/plasma-shell-package.html)
+
 
 
 

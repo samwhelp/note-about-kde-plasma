@@ -19,6 +19,7 @@
 * [微調腳本](#微調腳本)
 * [Resource](#resource)
 * [ISO](#iso)
+* [探索](#探索)
 * [相關筆記](#相關筆記)
 
 
@@ -56,6 +57,17 @@
 | [debian-iso-builder-respin-kde-plasma](https://github.com/samwhelp/debian-iso-builder-respin-kde-plasma) |
 | [lika-live-build-respin-kde](https://github.com/samwhelp/lika-live-build-respin-kde) |
 | [voidlinux-live-build-config-respin-kde-plasma](https://github.com/samwhelp/voidlinux-live-build-config-respin-kde-plasma) |
+
+
+
+
+## 探索
+
+* [探索](https://samwhelp.github.io/note-about-kde-plasma/read/explore.html)
+
+| 探索 |
+| ---- |
+| [plasma-shell-package](https://samwhelp.github.io/note-about-kde-plasma/read/explore/key-point/plasma-shell-package.html) |
 
 
 
