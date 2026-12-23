@@ -20,6 +20,7 @@
 * [Resource](#resource)
 * [ISO](#iso)
 * [探索](#探索)
+* [實驗](#實驗)
 * [相關筆記](#相關筆記)
 
 
@@ -68,6 +69,15 @@
 | 探索 |
 | ---- |
 | [plasma-shell-package](https://samwhelp.github.io/note-about-kde-plasma/read/explore/key-point/plasma-shell-package.html) |
+
+
+
+
+## 實驗
+
+| 實驗 |
+| ---- |
+| [kwin-session](https://github.com/samwhelp/kde-plasma-adjustment/tree/main/experiment/kwin-session/mykwin) |
 
 
 
