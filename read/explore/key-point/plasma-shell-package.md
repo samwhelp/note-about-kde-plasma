@@ -41,3 +41,31 @@ grand_parent: 探索
 ```
 add_executable(plasmashell)
 ```
+
+run
+
+``` sh
+plasmashell --help
+```
+
+show
+
+```
+Usage: plasmashell [options]
+Plasma Shell
+
+Options:
+  -d, --qmljsdebugger          Enable QML Javascript debugger
+  -n, --no-respawn             Do not restart plasma-shell automatically after
+                               a crash
+  -p, --shell-plugin <plugin>  Force loading the given shell plugin
+  --replace                    Replace an existing instance
+  --feedback                   Lists the available options for user feedback
+  -h, --help                   Displays help on commandline options.
+  --help-all                   Displays help, including generic Qt options.
+  -v, --version                Displays version information.
+  --author                     Show author information.
+  --license                    Show license information.
+  --desktopfile <file name>    The base file name of the desktop entry for this
+                               application.
+```
