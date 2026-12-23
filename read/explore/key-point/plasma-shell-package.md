@@ -128,6 +128,9 @@ Options:
 
 ## Explore
 
+> plasma-mobile
+
+
 * plasma-mobile / [plasma-mobile.service](https://invent.kde.org/plasma/plasma-mobile/-/blob/master/plasma-mobile.service)
 
 ``` sh
@@ -142,4 +145,125 @@ ExecStart=/usr/bin/startplasmamobile
 # start the shell
 export PLASMA_DEFAULT_SHELL=org.kde.plasma.mobileshell
 startplasma-wayland
+```
+
+
+
+
+> plasma-bigscreen
+
+
+* plasma-bigscreen / bin / [plasma-bigscreen-wayland.desktop.cmake](https://invent.kde.org/plasma/plasma-bigscreen/-/blob/master/bin/plasma-bigscreen-wayland.desktop.cmake#L5)
+
+``` ini
+Exec=@CMAKE_INSTALL_FULL_LIBEXECDIR@/plasma-dbus-run-session-if-needed ${CMAKE_INSTALL_FULL_BINDIR}/plasma-bigscreen-wayland
+```
+
+* plasma-bigscreen / bin / [plasma-bigscreen-wayland.in](https://invent.kde.org/plasma/plasma-bigscreen/-/blob/master/bin/plasma-bigscreen-wayland.in#L8-L11)
+
+``` sh
+# Source Bigscreen common environment
+. plasma-bigscreen-common-env
+
+startplasma-wayland --xwayland --libinput --exit-with-session=@KDE_INSTALL_FULL_LIBEXECDIR@/startplasma-waylandsession
+
+```
+
+
+* plasma-bigscreen / bin / [plasma-bigscreen-common-env](https://invent.kde.org/plasma/plasma-bigscreen/-/blob/master/bin/plasma-bigscreen-common-env#L16)
+
+``` sh
+export PLASMA_DEFAULT_SHELL=org.kde.plasma.bigscreen
+```
+
+
+
+
+> plasmashell
+
+* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L3003-L3012)
+
+``` cpp
+
+QString ShellCorona::defaultShell()
+{
+    KSharedConfig::Ptr startupConf = KSharedConfig::openConfig(QStringLiteral("plasmashellrc"));
+    KConfigGroup startupConfGroup(startupConf, u"Shell"_s);
+    const QString defaultValue = qEnvironmentVariable("PLASMA_DEFAULT_SHELL", u"org.kde.plasma.desktop"_s);
+    QString value = startupConfGroup.readEntry("ShellPackage", defaultValue);
+
+    // In the global theme an empty value was written, make sure we still return a shell package
+    return value.isEmpty() ? defaultValue : value;
+}
+
+```
+
+
+* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L326-L360)
+
+``` cpp
+
+void ShellCorona::setShell(const QString &shell)
+{
+    if (m_shell == shell) {
+        return;
+    }
+
+    m_shell = shell;
+
+    ...略...
+
+}
+
+```
+
+
+* plasma-workspace / shell / [main.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L326-L360)
+
+``` cpp
+        QCommandLineParser cliOptions;
+```
+
+
+* plasma-workspace / shell / [main.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/main.cpp#L150-L153)
+
+``` cpp
+
+        QCommandLineOption shellPluginOption(QStringList() << QStringLiteral("p") << QStringLiteral("shell-plugin"),
+                                             i18n("Force loading the given shell plugin"),
+                                             QStringLiteral("plugin"),
+                                             ShellCorona::defaultShell());
+
+```
+
+
+* plasma-workspace / shell / [main.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/main.cpp#L162)
+
+``` sh
+        cliOptions.addOption(shellPluginOption);
+```
+
+
+* plasma-workspace / shell / [main.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/main.cpp#L175)
+
+``` sh
+
+        corona.setShell(cliOptions.value(shellPluginOption));
+        if (!corona.kPackage().isValid()) {
+            qCritical() << "starting invalid corona" << corona.shell();
+            return 1;
+        }
+
+```
+
+
+
+
+## plasmashellrc
+
+* `~/.config/plasmashellrc`
+
+``` ini
+[Shell]
+ShellPackage=org.kde.plasma.desktop
 ```
