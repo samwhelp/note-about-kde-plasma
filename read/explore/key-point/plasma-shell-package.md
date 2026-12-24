@@ -407,6 +407,8 @@ starting invalid corona "org.kde.plasma.desktop-test"
 
 ## look_and_fell / layout.js
 
+* look_and_feel=org.kde.breeze.desktop
+
 > shell_package=org.kde.plasma.desktop
 
 ```
