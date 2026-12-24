@@ -356,3 +356,94 @@ starting invalid corona "org.kde.plasma.desktop-test"
             return 1;
         }
 ```
+
+
+
+
+## shell_package / layout.js
+
+
+* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L326-L361)
+
+``` cpp
+
+    script = m_testModeLayout;
+
+    if (script.isEmpty()) {
+        script = m_lookAndFeelPackage.filePath("layouts", QString(shell() + u"-layout.js"));
+    }
+    if (script.isEmpty()) {
+        script = kPackage().filePath("defaultlayout");
+    }
+
+```
+
+
+* libplasma / src / plasma / packagestructure / shell / [shellpackage.cpp](https://invent.kde.org/plasma/libplasma/-/blob/master/src/plasma/packagestructure/shell/shellpackage.cpp?ref_type=heads#L38)
+
+``` cpp
+        package->addFileDefinition("defaultlayout", QStringLiteral("layout.js"));
+```
+
+> Plasma Desktop scripting / [Running Scripts](https://develop.kde.org/docs/plasma/scripting/#running-scripts)
+
+* `on first run`: when plasmashell is started without any pre-existing configuration, the script called layout.js in the shell package will be executed. By default the following script is used:
+
+> shell_package=org.kde.plasma.desktop
+
+```
+/usr/share/plasma/shells/org.kde.plasma.desktop/contents/layout.js
+```
+
+> shell_package=other_name
+
+``` sh
+/usr/share/plasma/shells/${shell_package}/contents/layout.js
+```
+
+
+
+
+
+## look_and_fell / layout.js
+
+> shell_package=org.kde.plasma.desktop
+
+```
+/usr/share/plasma/look-and-feel/org.kde.breeze.desktop/contents/layouts/org.kde.plasma.desktop-layout.js
+```
+
+> shell_package=other_name
+
+``` sh
+/usr/share/plasma/look-and-feel/org.kde.breeze.desktop/contents/layouts/${shell_package}-layout.js
+```
+
+
+## config / plasma-appletsrc
+
+* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L697)
+
+``` cpp
+    KSharedConfig::Ptr conf = KSharedConfig::openConfig(QLatin1String("plasma-") + m_shell + QLatin1String("-appletsrc"), KConfig::SimpleConfig);
+```
+
+
+* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L807)
+
+``` cpp
+    QString configFileName(u"plasma-" + m_shell + u"-appletsrc");
+```
+
+
+> shell_package=org.kde.plasma.desktop
+
+```
+~/.config/plasma-org.kde.plasma.desktop-appletsrc
+```
+
+> shell_package=other_name
+
+``` sh
+~/.config/plasma-${shell_package}-appletsrc
+```
