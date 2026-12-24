@@ -346,3 +346,13 @@ show
 ```
 starting invalid corona "org.kde.plasma.desktop-test"
 ```
+
+* plasma-workspace / shell / [main.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/main.cpp#L175-L179)
+
+``` cpp
+        corona.setShell(cliOptions.value(shellPluginOption));
+        if (!corona.kPackage().isValid()) {
+            qCritical() << "starting invalid corona" << corona.shell();
+            return 1;
+        }
+```
