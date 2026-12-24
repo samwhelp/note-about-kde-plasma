@@ -43,7 +43,7 @@ has_children: true
 | [kded](https://invent.kde.org/frameworks/kded) | [GitHub](https://github.com/KDE/kded) |
 | [kglobalacceld](https://invent.kde.org/plasma/kglobalacceld) | [GitHub](https://github.com/KDE/kglobalacceld) |
 | [plasma-integration](https://invent.kde.org/plasma/plasma-integration) | [GitHub](https://github.com/KDE/plasma-integration) |
-| [libplasma](https://invent.kde.org/plasma/plasma-integration) | [GitHub](https://github.com/KDE/libplasma) |
+| [libplasma](https://invent.kde.org/plasma/libplasma) | [GitHub](https://github.com/KDE/libplasma) |
 | [kpackage](https://invent.kde.org/frameworks/kpackage) | [GitHub](https://github.com/KDE/kpackage) |
 | [kconfig](https://invent.kde.org/frameworks/kconfig) | [GitHub](https://github.com/KDE/kconfig) |
 
@@ -55,7 +55,7 @@ has_children: true
 | Plasma Core | GitHub |
 | ----------- | ------ |
 | [plasma-workspace](https://invent.kde.org/plasma/plasma-workspace) | [GitHub](https://github.com/KDE/plasma-workspace) |
-| [libplasma](https://invent.kde.org/plasma/plasma-integration) | [GitHub](https://github.com/KDE/libplasma) |
+| [libplasma](https://invent.kde.org/plasma/libplasma) | [GitHub](https://github.com/KDE/libplasma) |
 | [kpackage](https://invent.kde.org/frameworks/kpackage) | [GitHub](https://github.com/KDE/kpackage) |
 | [kconfig](https://invent.kde.org/frameworks/kconfig) | [GitHub](https://github.com/KDE/kconfig) |
 
