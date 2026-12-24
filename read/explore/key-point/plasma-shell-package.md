@@ -363,7 +363,7 @@ starting invalid corona "org.kde.plasma.desktop-test"
 ## shell_package / layout.js
 
 
-* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L326-L361)
+* plasma-workspace / shell / [shellcorona.cpp](https://invent.kde.org/plasma/plasma-workspace/-/blob/master/shell/shellcorona.cpp#L1121-L1128)
 
 ``` cpp
 
@@ -379,13 +379,13 @@ starting invalid corona "org.kde.plasma.desktop-test"
 ```
 
 
-* libplasma / src / plasma / packagestructure / shell / [shellpackage.cpp](https://invent.kde.org/plasma/libplasma/-/blob/master/src/plasma/packagestructure/shell/shellpackage.cpp?ref_type=heads#L38)
+* libplasma / src / plasma / packagestructure / shell / [shellpackage.cpp](https://invent.kde.org/plasma/libplasma/-/blob/master/src/plasma/packagestructure/shell/shellpackage.cpp#L38)
 
 ``` cpp
         package->addFileDefinition("defaultlayout", QStringLiteral("layout.js"));
 ```
 
-> Plasma Desktop scripting / [Running Scripts](https://develop.kde.org/docs/plasma/scripting/#running-scripts)
+> See: Plasma Desktop scripting / [Running Scripts](https://develop.kde.org/docs/plasma/scripting/#running-scripts)
 
 * `on first run`: when plasmashell is started without any pre-existing configuration, the script called layout.js in the shell package will be executed. By default the following script is used:
 
