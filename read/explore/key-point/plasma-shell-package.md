@@ -449,3 +449,12 @@ starting invalid corona "org.kde.plasma.desktop-test"
 ``` sh
 ~/.config/plasma-${shell_package}-appletsrc
 ```
+
+
+
+
+## Experiment
+
+| Experiment |
+| ---------- |
+| [plasma-session](https://github.com/samwhelp/kde-plasma-adjustment/tree/main/experiment/plasma-session) |
